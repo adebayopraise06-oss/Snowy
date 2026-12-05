@@ -1,0 +1,8 @@
+{
+  "name": "Snowy",
+  "description": "Upload any PDF and turn lecture notes, textbooks, or papers into interactive study questions and flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
